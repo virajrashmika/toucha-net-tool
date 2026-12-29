@@ -47,4 +47,4 @@ For meeting notes, click **Download** once on the page Meetings (264 MB for each
 Free to use, at home and at work. This page has the finished app, not its source code. The licences of the free parts in the
 app are in Settings > About > Licences.
 
-Made by Viraj Rashmika: [YouTube](https://www.youtube.com/@TOUCHAMLBB) | [itch.io](https://viraj-rashmika.itch.io/) | [LinkedIn](https://www.linkedin.com/in/viraj-rashmika-b872421bb/)
+Made by Viraj Rashmika: [YouTube @TOUCHAMLBB](https://www.youtube.com/@TOUCHAMLBB) | [YouTube @GamingTOUCHA](https://www.youtube.com/@GamingTOUCHA) | [itch.io](https://viraj-rashmika.itch.io/) | [LinkedIn](https://www.linkedin.com/in/viraj-rashmika-b872421bb/)
